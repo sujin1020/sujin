@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>원숭이 갤러리</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: linear-gradient(135deg, #fce4ec, #f8bbd0);
+            min-height: 100vh;
+            font-family: 'Segoe UI', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+        .card {
+            background: white;
+            border-radius: 24px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+            padding: 40px;
+            max-width: 800px;
+            width: 100%;
+            text-align: center;
+        }
+        h1 { font-size: 2em; color: #880e4f; margin-bottom: 8px; }
+        .subtitle { color: #ad1457; margin-bottom: 24px; font-size: 1.1em; }
+        .gallery { display: flex; flex-direction: column; gap: 24px; }
+        .gallery img {
+            width: 100%;
+            object-fit: contain;
+            border-radius: 16px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+        }
+        .caption { color: #666; font-size: 0.95em; margin-top: 6px; }
+        .nav { margin-top: 24px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+        .nav a {
+            display: inline-block;
+            padding: 12px 24px;
+            background: #d81b60;
+            color: white;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: 600;
+            transition: background 0.2s;
+        }
+        .nav a:hover { background: #880e4f; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>원숭이와 친구들</h1>
+        <p class="subtitle">인형같은 원숭이 & 치비 스타일 원숭이</p>
+        <div class="gallery">
+            <div>
+                <img src="아기_원숭이의_얼굴을_인형처럼_아주_202606201002.jpeg" alt="인형 같은 원숭이">
+                <p class="caption">인형처럼 아주 귀여운 원숭이</p>
+            </div>
+            <div>
+                <img src="아기_원숭이의_얼굴을_치비(chibi)_스타일처럼_202606201002.jpeg" alt="치비 스타일 원숭이">
+                <p class="caption">치비(chibi) 스타일 원숭이</p>
+            </div>
+        </div>
+        <div class="nav">
+            <a href="index.html">깜찍 원숭이</a>
+            <a href="detail.html">인형 원숭이</a>
+            <a href="detail2.html">원숭이와 친구들</a>
+            <a href="detail3.html">치와와 친구</a>
+            <a href="detail4.html">아기 원숭이와 곰</a>
+        </div>
+    </div>
+</body>
+</html>
